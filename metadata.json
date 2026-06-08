@@ -1,0 +1,6 @@
+{
+  "name": "Mubarak Food Restaurant",
+  "description": "Professional food ordering website for Mubarak Food and Restaurant with a dark theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
